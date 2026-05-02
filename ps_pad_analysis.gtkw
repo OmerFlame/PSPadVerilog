@@ -1,0 +1,50 @@
+[*]
+[*] GTKWave Analyzer v3.3.127 (w)1999-2026 BSI
+[*] Sat Apr 25 20:45:17 2026
+[*]
+[dumpfile] "/home/omershamai/PSPadReimpl/psx.vcd"
+[dumpfile_mtime] "Sat Apr 25 20:33:25 2026"
+[dumpfile_size] 273356670
+[savefile] "/home/omershamai/PSPadReimpl/ps_pad_analysis.gtkw"
+[timestart] 16642300000
+[size] 3440 1347
+[pos] -46 -46
+*-25.200001 16805900000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_psx.
+[treeopen] tb_psx.uut.
+[treeopen] tb_psx.uut.pad_transceiver.
+[sst_width] 209
+[signals_width] 206
+[sst_expanded] 1
+[sst_vpaned_height] 416
+@28
+tb_psx.uut.poll_tick
+tb_psx.uut.poll_state[2:0]
+tb_psx.uut.should_prepare_tx_byte
+@22
+tb_psx.uut.cmd_state_machine.txd_byte[7:0]
+@28
+tb_psx.uut.begin_transaction
+@200
+-
+@28
+tb_psx.uut.pad_transceiver.clkgen.should_generate
+tb_psx.uut.pad_transceiver.pad_clk
+tb_psx.uut.pad_transceiver.pad_tx_bus
+tb_psx.uut.pad_transceiver.pad_rx_bus
+@22
+tb_psx.uut.pad_transceiver.tx_shift_reg[7:0]
+tb_psx.uut.pad_transceiver.rxd_byte[7:0]
+@28
+tb_psx.uut.pad_transceiver.pad_cs
+tb_psx.uut.ack_bus
+@22
+tb_psx.uut.rxd_byte_1[7:0]
+tb_psx.uut.rxd_byte_2[7:0]
+tb_psx.uut.rxd_byte_3[7:0]
+tb_psx.uut.rxd_byte_4[7:0]
+tb_psx.uut.rxd_byte_5[7:0]
+@23
+tb_psx.uut.rxd_byte_6[7:0]
+[pattern_trace] 1
+[pattern_trace] 0
