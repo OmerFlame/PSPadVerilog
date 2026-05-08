@@ -283,7 +283,7 @@ always @(posedge clk) begin
         is_dualshock <= 0;
     end else if (already_configured) begin
         if (should_prepare_byte) begin
-            case (byte_counter) 
+            case (byte_counter)
                 0: txd_byte <= 8'h01;
                 1: txd_byte <= 8'h42;
                 2: txd_byte <= 8'h00;
@@ -325,7 +325,7 @@ always @(posedge clk) begin
                             // 0x03: DualShock
                             //
                             // we wish to properly report if the connected controller is a DualShock or something else.
-                            
+
                             is_dualshock <= rxd_byte == 8'h03 ? 1 : 0;
                             txd_byte <= 8'h00;
                         end
@@ -390,7 +390,7 @@ always @(posedge clk) begin
         end
     end
 end
-    
+
 endmodule
 
 module ps_pad_clkgen #(
@@ -421,7 +421,7 @@ always @(posedge clk) begin
     end
 end
 
-endmodule;
+endmodule
 
 module transceiver #(
     parameter FPGA_CLK_HZ = 50_000_000, // FPGA clock speed parameter
@@ -510,12 +510,12 @@ always @(posedge clk) begin
                 bits_received <= 0;
                 rxd_byte <= 0;
             end
-        end        
+        end
     end
 end
 
 always @(posedge clk) begin
     sclk_prev <= pad_clk;
 end
-    
+
 endmodule

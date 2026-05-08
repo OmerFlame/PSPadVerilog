@@ -1,0 +1,56 @@
+## LFE5UM5G-85F-EVN Pin Constraints for PSPad
+## Reference: FPGA-EB-02017-1.3 ECP5 Evaluation Board User Guide
+
+## Clock — 12MHz from FTDI (JP2 installed)
+LOCATE COMP "clk_12mhz" SITE "A10";
+IOBUF PORT "clk_12mhz" IO_TYPE=LVCMOS33;
+FREQUENCY PORT "clk_12mhz" 12 MHZ;
+
+## Reset — Push button SW2 (GSRN), active-low
+LOCATE COMP "gsrn" SITE "G2";
+IOBUF PORT "gsrn" IO_TYPE=LVCMOS33;
+
+## DIP Switch SW5 (active-low, 4.7k pullup)
+LOCATE COMP "sw1" SITE "J1";
+LOCATE COMP "sw2" SITE "H1";
+LOCATE COMP "sw3" SITE "K1";
+LOCATE COMP "sw4" SITE "E15";
+IOBUF PORT "sw1" IO_TYPE=LVCMOS33;
+IOBUF PORT "sw2" IO_TYPE=LVCMOS33;
+IOBUF PORT "sw3" IO_TYPE=LVCMOS33;
+IOBUF PORT "sw4" IO_TYPE=LVCMOS33;
+
+## PMOD J31 — Gamepad SPI interface
+## Pin 1 (C6) = pad_rx_bus (MISO from gamepad)
+## Pin 2 (C7) = ack_bus
+## Pin 7 (C8) = pad_cs
+## Pin 8 (B8) = pad_tx_bus (MOSI to gamepad)
+## Pin 9 (A7) = pad_clk_bus (SCLK)
+LOCATE COMP "pmod_1" SITE "C6";
+LOCATE COMP "pmod_2" SITE "C7";
+LOCATE COMP "pmod_7" SITE "C8";
+LOCATE COMP "pmod_8" SITE "B8";
+LOCATE COMP "pmod_9" SITE "A7";
+IOBUF PORT "pmod_1" IO_TYPE=LVCMOS33;
+IOBUF PORT "pmod_2" IO_TYPE=LVCMOS33;
+IOBUF PORT "pmod_7" IO_TYPE=LVCMOS33;
+IOBUF PORT "pmod_8" IO_TYPE=LVCMOS33;
+IOBUF PORT "pmod_9" IO_TYPE=LVCMOS33;
+
+## LEDs — Bank 1, active-low
+LOCATE COMP "led0" SITE "A13";
+LOCATE COMP "led1" SITE "A12";
+LOCATE COMP "led2" SITE "B19";
+LOCATE COMP "led3" SITE "A18";
+LOCATE COMP "led4" SITE "B18";
+LOCATE COMP "led5" SITE "C17";
+LOCATE COMP "led6" SITE "A17";
+LOCATE COMP "led7" SITE "B17";
+IOBUF PORT "led0" IO_TYPE=LVCMOS25;
+IOBUF PORT "led1" IO_TYPE=LVCMOS25;
+IOBUF PORT "led2" IO_TYPE=LVCMOS25;
+IOBUF PORT "led3" IO_TYPE=LVCMOS25;
+IOBUF PORT "led4" IO_TYPE=LVCMOS25;
+IOBUF PORT "led5" IO_TYPE=LVCMOS25;
+IOBUF PORT "led6" IO_TYPE=LVCMOS25;
+IOBUF PORT "led7" IO_TYPE=LVCMOS25;
